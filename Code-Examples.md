@@ -16,6 +16,8 @@ The *code_search* function returns 10 results per page by default, this can be c
 * `query` search term
 * `page_number` result page starts at 0 through to 49
 * `per_page` number of results wanted per page. Maximum is 100 (defaults to 10)
+* `code_sources` allows filtering to sources supplied by return types. Supply a list to filter to multiple sources.
+### code_sources
 * ...
 
 
