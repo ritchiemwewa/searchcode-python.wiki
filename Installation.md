@@ -1,23 +1,19 @@
 # PyPI
-searchcode-cli can be installed from pypi using the command:
+searchcode can be installed from pypi using the command:
 ```
-pip install searchcode-cli
+pip install searchcode
 ```
-# Docker
-Alternatively, you can pull the docker container from dockerhub by running the command:
-```
-docker pull rly0nheart/searchcode-cli
-```
+
 # Build From Source
-Or if you wish to build searchcode-cli from source, you can follow these steps:
+Or if you wish to build searchcode from source, you can follow these steps:
 
 **1. Clone the repository**
 ```
-git clone https://github.com/rly0nheart/searchcode-cli
+git clone https://github.com/rly0nheart/searchcode
 ```
-**2. Move to searchcode-cli directory**
+**2. Move to searchcode directory**
 ```
-cd searchcode-cli
+cd searchcode
 ```
 **3. Build the .whl file**
 Before you start building the .whl, you should first install the build package (if you dont already have it)
