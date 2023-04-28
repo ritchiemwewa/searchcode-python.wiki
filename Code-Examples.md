@@ -11,13 +11,11 @@ for result in code_search(query="soup"):
 ```
 
 ## Parameters
-* `query` search term.
-* `page_number` Result page starts at 0 through to 49.
-* `per_page` Number of results wanted per page. Maximum is 100 (defaults to 10).
-* `max_retries` Number of times the API handler should try sending the request in case of a network error (defaults to 3).
-* `backoff_time`The time to wait before sending another request to the API (defaults to 10 seconds).
-* `code_sources` Allows filtering results to specified sources.
-* `code_languages` allows filtering results to specified languages.
+* `query` (str) search term.
+* `page_number` (int) Result page starts at 0 through to 49.
+* `per_page` Number (int) of results wanted per page. Maximum is 100 (defaults to 10).
+* `code_sources` (list) Allows filtering results to specified sources.
+* `code_languages` (list) Allows filtering results to specified languages.
 
 ### code_sources
 * Google Code
@@ -50,9 +48,7 @@ pprint(code)
 ```
 
 ## Parameters
-* `code_id` Code ID from a code file which can be found as the id in a code_search result.
-* `max_retries` Number of times the API handler should try sending the request in case of a network error (defaults to 3).
-* `backoff_time` The time to wait before sending another request to the API (defaults to 10 seconds).
+* `code_id` (int) Code ID from a code file which can be found as the id in a code_search result.
 
 ***
 
@@ -68,6 +64,4 @@ for result in related_results(code_id=4061576):
 ```
 
 ## Parameters
-* `code_id` Code ID from a code file which can be found as the id in a code_search result.
-* `max_retries` Number of times the API handler should try sending the request in case of a network error (defaults to 3).
-* `backoff_time` The time to wait before sending another request to the API (defaults to 10 seconds).
+* `code_id` (int) Code ID from a code file which can be found as the id in a code_search result
