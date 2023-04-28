@@ -1,8 +1,12 @@
 # PyPI
 searchcode can be installed from pypi using the command:
 ```
-pip install searchcode
+pip install searchcode-cli
 ```
+
+## Note
+> You can also install it by running `pip install searchcode`
+>> `searchcode` is a dummy package that installs `searchcode-cli`
 
 # Build From Source
 Or if you wish to build searchcode from source, you can follow these steps:
