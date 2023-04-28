@@ -15,7 +15,7 @@ pip install searchcode-cli
 pip install git+https://github.com/rly0nheart/searchcpde-cli.git
 ```
 
-# Build From Source
+# Build & Install from source
 Or if you wish to build searchcode from source, you can follow these steps:
 
 **1. Clone the repository**
