@@ -1,6 +1,6 @@
 # code_search
-Queries the code index and returns results that match the specified query
-The *code_search* function returns 10 results per page by default, this can be changed in the *per_page* parameter (the maximum setting is 100).
+Queries the code index and returns 10 results by default (maximum is 100).
+If the results list is empty, then this indicates that you have reached the end of the available results.
 
 ```Python
 from pprint import pprint
@@ -11,33 +11,33 @@ for result in code_search(query="soup"):
 ```
 
 ## Parameters
-* `query` (str) search term.
+* `query` (str) The search query string.
 * `page_number` (int) Result page starts at 0 through to 49.
-* `per_page` Number (int) of results wanted per page. Maximum is 100 (defaults to 10).
-* `code_sources` (list) Allows filtering results to specified sources.
-* `code_languages` (list) Allows filtering results to specified languages.
-
+* `per_page` (int) Number of results wanted per page max 100. (defaults to 10).
+* `code_sources` (list) A list of source names used as filters.
+* `code_languages` (list) A list of programming language names used as filters.
+> To fetch all results for a given query, keep incrementing 'page_number' until you get a response with an empty results list.
 ### code_sources
-* Google Code
-* GitHub
-* BitBucket
-* Sourceforge
-* CodePlex
-* Minix3
-* Fedora Project
-* Seek Quarry
-* Tizen
-* Gitorious
-* Google Android
-* GitLab
-* Codeberg
-* Repo.or.cz
-* Sr.ht
+- [x] Google Code
+- [x] GitHub
+- [x] BitBucket
+- [x] Sourceforge
+- [x] CodePlex
+- [x] Minix3
+- [x] Fedora Project
+- [x] Seek Quarry
+- [x] Tizen
+- [x] Gitorious
+- [x] Google Android
+- [x] GitLab
+- [x] Codeberg
+- [x] Repo.or.cz
+- [x] Sr.ht
 
 ***
 
 # code_result
-Returns the raw data from a code file given the code id.
+Retrieves the raw data for a code file based on the given code ID.
 
 ```Python
 from pprint import pprint
@@ -48,8 +48,8 @@ pprint(code)
 ```
 
 ## Parameters
-* `code_id` (int) Code ID from a code file which can be found as the id in a code_search result.
-
+* `code_id` (int) The ID of the code file to retrieve.
+> The `code_id` parameter accepts the `id` of a code file as returned by a `code_search` result.
 ***
 
 # related_results
@@ -64,4 +64,5 @@ for result in related_results(code_id=4061576):
 ```
 
 ## Parameters
-* `code_id` (int) Code ID from a code file which can be found as the id in a code_search result
+* `code_id` (int) The ID of the code file to retrieve.
+> The `code_id` parameter accepts the `id` of a code file as returned by a `code_search` result.
