@@ -16,6 +16,9 @@ for result in code_search(query="soup"):
 * `per_page` (int) Number of results wanted per page max 100. (defaults to 10).
 * `code_sources` (list) A list of source names used as filters.
 * `code_languages` (list) A list of programming language names used as filters.
+
+## Returns
+A list of code search results, where each result is a dictionary containing metadata about a code file, such as its filename, repository, and lines of code.
 > To fetch all results for a given query, keep incrementing 'page_number' until you get a response with an empty results list.
 ### code_sources
 - [x] Google Code
@@ -49,6 +52,9 @@ pprint(code)
 
 ## Parameters
 * `code_id` (int) The ID of the code file to retrieve.
+
+## Returns
+The raw data for the code file, if the API call is successful.
 > The `code_id` parameter accepts the `id` of a code file as returned by a `code_search` result.
 ***
 
@@ -65,4 +71,7 @@ for result in related_results(code_id=4061576):
 
 ## Parameters
 * `code_id` (int) The ID of the code file to retrieve.
+
+## Returns
+A list of related results, where each result is a dictionary containing metadata about a code file, such as its filename, repository, and lines of code.
 > The `code_id` parameter accepts the `id` of a code file as returned by a `code_search` result.
